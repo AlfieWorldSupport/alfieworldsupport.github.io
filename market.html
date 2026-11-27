@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alfie Marketplace</title>
+  <meta name="description" content="Skills, characters, voices and personalities for Alfie, checked by Alfie's curator. Open any of them straight in the app.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <img src="icon.png" alt="">
+      <a class="name" href="./">Alfie</a>
+      <nav>
+        <a href="./">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="market.html" aria-current="page">Marketplace</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="market-head">
+      <h1>Marketplace</h1>
+      <p>Skills, characters, voices and personalities for Alfie, checked by Alfie's curator. <strong>Open in Alfie</strong> shows the listing in the app, where you can preview it and install it.</p>
+      <p class="small">Don't have Alfie yet? <a href="https://github.com/AlfieWorldSupport/alfie-releases/releases/latest">Download it for Windows</a>, then come back. Want to share something you made? Use <strong>Upload</strong> in Alfie's Marketplace (<a href="https://github.com/AlfieWorldSupport/alfie-marketplace/blob/main/SUBMITTING.md">how it works</a>).</p>
+    </section>
+
+    <div class="market-tools">
+      <input id="search" type="search" placeholder="Search" aria-label="Search the Marketplace">
+      <div class="kind-chips" role="group" aria-label="Kind">
+        <button data-kind="all" aria-pressed="true">Everything</button>
+        <button data-kind="skill" aria-pressed="false">Skills</button>
+        <button data-kind="character" aria-pressed="false">Characters</button>
+        <button data-kind="voice" aria-pressed="false">Voices</button>
+        <button data-kind="personality" aria-pressed="false">Personalities</button>
+      </div>
+    </div>
+
+    <p id="status" class="small" role="status">Loading…</p>
+    <div id="grid" class="market-grid"></div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Alfie</span>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="https://github.com/AlfieWorldSupport/alfie-marketplace/issues">Contact and help</a>
+    </div>
+  </footer>
+  <script src="market.js"></script>
+</body>
+</html>
