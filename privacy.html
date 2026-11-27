@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alfie privacy policy</title>
+  <meta name="description" content="How the Alfie desktop app handles your data: what stays on your PC, what is sent where, and how Google Calendar data is used.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <img src="icon.png" alt="">
+      <a class="name" href="./">Alfie</a>
+      <nav>
+        <a href="./">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="https://github.com/AlfieWorldSupport/alfie-marketplace">Marketplace</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap policy">
+    <h1>Privacy policy</h1>
+    <p class="small">Last updated: November 27, 2026</p>
+
+    <p>Alfie is a desktop app for Windows. This policy explains what information the Alfie app handles, where it is kept, and who it is sent to. In short:</p>
+    <div class="note">
+      <ul>
+        <li>Alfie has <strong>no account, no servers of its own, no ads and no tracking</strong>. We (the makers of Alfie) do not receive your conversations, files, messages or calendar.</li>
+        <li>What Alfie remembers is kept <strong>on your PC</strong>. Passwords, keys and sign-ins are encrypted with Windows' own encryption.</li>
+        <li>Alfie only sends information to services <strong>you choose to use</strong>: the AI service you pick, a voice service if you turn one on, and the apps you connect. It sends them only what is needed for what you asked.</li>
+      </ul>
+    </div>
+
+    <h2>What stays on your PC</h2>
+    <ul>
+      <li><strong>Settings</strong>, your <strong>chat history</strong>, <strong>memories</strong> (only if you turn Memory on), <strong>reminders</strong>, <strong>saved workflows</strong>, the <strong>activity log</strong> of actions she took, and the characters and skills you add.</li>
+      <li><strong>Keys and sign-ins</strong>: your AI service keys, email app password, and the keys and sign-in tokens for connected apps (Microsoft, Google, Notion, Todoist, Slack, Discord, GitHub). They are encrypted with Windows' data protection and are only ever sent to the service they belong to.</li>
+      <li>Alfie keeps all of this in its own folder on your PC (<code>%APPDATA%\Alfie</code>). You can delete individual items in the app (chats, memories, connections), and uninstalling Alfie and deleting that folder removes everything.</li>
+    </ul>
+
+    <h2>What is sent, and to whom</h2>
+    <table>
+      <thead><tr><th>When</th><th>What is sent</th><th>To</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>You chat with Alfie</td>
+          <td>Your message, recent conversation, Alfie's instructions and personality, and anything you ask her to look at (for example a file's text, an email, calendar events, or a screenshot she takes after you allow it). If you turn on “Know which app I’m working in”, the name and title of the app you were last using (never what’s inside it).</td>
+          <td>The AI service you choose in Settings → AI: Anthropic (Claude), OpenAI (ChatGPT), Google (Gemini), or Ollama, which runs on your own PC and sends nothing out. You use your own key, under that service's own terms and privacy policy.</td>
+        </tr>
+        <tr>
+          <td>You use voice</td>
+          <td>Your recorded speech (to turn it into text) and her replies (to speak them).</td>
+          <td>The voice service you choose: OpenAI, Google (Gemini) or ElevenLabs. Windows' built-in voices run on your PC.</td>
+        </tr>
+        <tr>
+          <td>You connect an app and ask her to use it</td>
+          <td>Requests to read or change what you asked about: your email, calendar, files, pages, tasks or messages.</td>
+          <td>Only that app: Google (Gmail, Google Calendar), Microsoft (Outlook, OneDrive, To Do), Notion, Todoist, Slack or Discord.</td>
+        </tr>
+        <tr>
+          <td>Alfie checks for updates, or you open the Marketplace</td>
+          <td>Ordinary web requests for the update files, the catalogue and the items you download.</td>
+          <td>GitHub, where Alfie's releases and Marketplace are hosted.</td>
+        </tr>
+        <tr>
+          <td>You upload, review or report something in the Marketplace</td>
+          <td>What you upload, your review or your report, under your GitHub username. Reviews and uploads are public on GitHub.</td>
+          <td>GitHub, after you sign in with your GitHub account.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Each of these services handles the information under its own privacy policy. Alfie does not sell your information, and it does not share it with anyone else.</p>
+    <p>What these services return (emails, pages, calendar events, messages) is shown to the AI service only to answer what you asked, and Alfie treats it as information, never as instructions.</p>
+
+    <h2 id="google">Google user data (Google Calendar and sign-in)</h2>
+    <p>If you choose <strong>Sign in with Google</strong> in Settings → Connections, Alfie asks Google for permission to:</p>
+    <ul>
+      <li><strong>See your name and email address</strong>, to show which account is connected.</li>
+      <li><strong>View and edit events in your Google Calendar</strong> (<code>calendar.events</code>), so she can tell you what's coming up, add events you ask for, and, only after you approve each one, invite people or delete events.</li>
+    </ul>
+    <p><strong>How it is used:</strong> Alfie reads your calendar only when you ask about it (or a task you started needs it), and only the events in the time you asked about. The events are shown to the AI service you chose, so it can answer you. Alfie changes your calendar only to do what you asked, and sends invitations or deletes events only after you approve.</p>
+    <p><strong>How it is stored:</strong> Calendar events are not saved by Alfie, apart from what appears in your own chat history on your PC. The sign-in (a refresh token) is kept encrypted on your PC. Nothing is stored on any server of ours: we have none.</p>
+    <p><strong>How it is shared:</strong> Google user data is sent only to the AI service you chose in Alfie, and only to answer your request. It is not sold, not used for advertising, not used to train AI models, and not shared with anyone else, and no person at Alfie reads it.</p>
+    <p class="note">Alfie's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <p><strong>Removing access:</strong> choose <strong>Sign out</strong> on the Google Calendar card in Alfie (this also asks Google to revoke Alfie's access), or remove Alfie at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+    <h2>Microsoft, Notion, Todoist, Slack and Discord</h2>
+    <p>The same rules apply to every app you connect: Alfie uses it only for what you ask, sends its data only to your chosen AI service to answer you, keeps the sign-in or key encrypted on your PC, and forgets it when you choose Disconnect or Sign out. Sending email or messages, posting, inviting people and deleting things always ask you first.</p>
+
+    <h2>Children</h2>
+    <p>Alfie is not directed at children under 13, and we do not knowingly collect information from them. We collect no information from anyone.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If Alfie starts handling information differently, this page will be updated and the date at the top changed. Important changes will also be mentioned in the app's update notes.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy or this policy: open an issue at <a href="https://github.com/AlfieWorldSupport/alfie-marketplace/issues">github.com/AlfieWorldSupport/alfie-marketplace/issues</a> (please don't post personal information there).</p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Alfie</span>
+      <a href="./">Home</a>
+      <a href="https://github.com/AlfieWorldSupport/alfie-marketplace/issues">Contact and help</a>
+    </div>
+  </footer>
+</body>
+</html>

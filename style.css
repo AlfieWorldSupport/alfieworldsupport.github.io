@@ -1,0 +1,67 @@
+:root {
+  --bg: #f7f6fc;
+  --surface: #ffffff;
+  --text: #1d1b29;
+  --muted: #5d5a70;
+  --border: #e2dff0;
+  --accent: #6c4fd8;
+  --accent-text: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14151c;
+    --surface: #1c1e28;
+    --text: #ebe9f5;
+    --muted: #a3a0b8;
+    --border: #2f3344;
+    --accent: #8b6cf0;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--accent); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+header.top { border-bottom: 1px solid var(--border); }
+header.top .wrap { display: flex; align-items: center; gap: 12px; padding-top: 14px; padding-bottom: 14px; }
+header.top img { width: 36px; height: 36px; }
+header.top .name { font-weight: 700; font-size: 20px; color: var(--text); text-decoration: none; }
+header.top nav { margin-left: auto; display: flex; gap: 18px; font-size: 15px; }
+header.top nav a { color: var(--muted); text-decoration: none; }
+header.top nav a:hover, header.top nav a[aria-current] { color: var(--text); }
+.hero { text-align: center; padding: 64px 0 40px; }
+.hero img { width: 112px; height: 112px; }
+.hero h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.1; margin: 18px 0 12px; }
+.hero p { font-size: 20px; color: var(--muted); max-width: 620px; margin: 0 auto 28px; }
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--accent-text);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 26px;
+  border-radius: 12px;
+}
+.button:hover { filter: brightness(1.08); }
+.small { font-size: 14px; color: var(--muted); }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; padding: 24px 0 48px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
+.card h3 { margin: 0 0 6px; font-size: 18px; }
+.card p { margin: 0; color: var(--muted); font-size: 15.5px; }
+section.text { padding: 8px 0 32px; }
+section.text h2 { margin-top: 36px; }
+footer { border-top: 1px solid var(--border); padding: 22px 0 40px; color: var(--muted); font-size: 14px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.policy { padding-top: 36px; padding-bottom: 24px; }
+.policy h1 { font-size: 36px; margin-bottom: 4px; }
+.policy h2 { margin-top: 34px; font-size: 22px; }
+.policy li { margin: 6px 0; }
+.policy table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 10px 0; display: block; overflow-x: auto; }
+.policy th, .policy td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); padding: 8px 10px; }
+.policy th { white-space: nowrap; }
+.note { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 10px; padding: 12px 16px; }
