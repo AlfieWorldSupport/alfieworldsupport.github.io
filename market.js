@@ -6,8 +6,8 @@
   const STATS = 'https://raw.githubusercontent.com/AlfieWorldSupport/alfie-marketplace/stats/stats.json';
   // Same as CURATOR_KEYS in the app (Ed25519 public key, SPKI DER, base64).
   const CURATOR_KEYS = ['MCowBQYDK2VwAyEANEYgbTxU4HXXo2ABlgtoltwhXdSleQUkhJ7g/2bvGIA='];
-  const KINDS = { skill: 'Skill', character: 'Character', animation: 'Animation', voice: 'Voice', personality: 'Personality' };
-  const ICONS = { skill: '✦', character: '☺', animation: '❖', voice: '♪', personality: '❋' };
+  const KINDS = { skill: 'Skill', character: 'Character', accessory: 'Accessory', animation: 'Animation', voice: 'Voice', personality: 'Personality' };
+  const ICONS = { skill: '✦', character: '☺', accessory: '✿', animation: '❖', voice: '♪', personality: '❋' };
 
   const $ = (s) => document.querySelector(s);
   const grid = $('#grid');
